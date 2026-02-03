@@ -1,3 +1,3 @@
-﻿namespace AuthService.DTOs;
+namespace AuthService.DTOs;
 
-public record RegisterRequest(string Email, string Password);
+public record RegisterRequest(string Name, string Email, string Password, string? Role);
